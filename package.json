@@ -1,0 +1,14 @@
+{
+  "name": "markdown-utils",
+  "version": "1.0.0",
+  "description": "CLI tools for markdown file manipulation",
+  "main": "markdown-utils.js",
+  "type": "module",
+  "scripts": {
+    "info": "node markdown-utils.js info",
+    "extract": "node markdown-utils.js extract",
+    "links": "node markdown-utils.js links",
+    "outline": "node markdown-utils.js outline"
+  },
+  "license": "MIT"
+}
